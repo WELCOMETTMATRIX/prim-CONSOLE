@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## App architecture
+- Use TanStack Start with the existing file-based router; this preserves the supported deployment stack.
+- Keep the official PRISM SDK and declarations in src/lib/prism and call the published engine without credentials; this app is a stateless public developer console.
